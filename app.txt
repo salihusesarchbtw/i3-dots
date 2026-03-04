@@ -1,0 +1,16 @@
+i3lock
+maim
+firefox
+chromium
+kamoso
+polybar
+rofi
+i3wm
+i3
+ncdu
+ani-cli
+mpv 
+vlc
+gthumb
+btop
+
